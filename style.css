@@ -1,0 +1,43 @@
+body{
+  background-color: rgba(0, 0, 0, 0.507);
+}
+
+h1{
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: blue;
+  margin-left: 15px;
+  font-size: 60px;
+}
+
+p{
+  font-weight: bold;
+  font-size: 80px;
+  margin-left: 150px;
+}
+div{
+  border: 1px solid black;
+  border-radius: 10px;
+  width: 520px;
+  height: 1270px;
+  background-color: white;
+  margin: auto;
+}
+
+#mylabel{
+  margin-left: 70px;
+  font-size: 3em;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#myButton{
+  font-size: 3em;
+  font-size: 3em;
+  font-weight: bold;
+  font-family: helvetica;
+  margin-left: 100px;
+  margin-top: 80px;
+  background-color: rgba(255, 0, 0, 0.753);
+  border-radius: 5px;
+}
